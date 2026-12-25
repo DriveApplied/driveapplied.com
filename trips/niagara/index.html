@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>We’re going to Niagara Falls</title>
+  <meta name="description" content="Five days, four ponchos, one very large waterfall. Spring 2027.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#06262e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Limelight&display=swap">
+  <link rel="stylesheet" href="niagara.css">
+</head>
+<body>
+  <dialog id="cover" class="cover" aria-labelledby="coverTitle">
+    <form id="coverForm" method="dialog">
+      <h2 id="coverTitle">Christine, this present didn’t fit in the box.</h2>
+      <button type="submit">Open it</button>
+    </form>
+  </dialog>
+
+  <header class="hero">
+    <svg class="scene" id="scene" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04171f"/><stop offset="1" stop-color="#155361"/></linearGradient>
+        <linearGradient id="sheet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".25" stop-color="#04171f" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></linearGradient>
+        <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c8d86"/><stop offset="1" stop-color="#06262e"/></linearGradient>
+        <radialGradient id="puff"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1200" height="800" fill="url(#sky)"/>
+      <g id="stars" fill="#fff"></g>
+      <g class="skyline">
+        <path d="M0 440V372h70v-30h60v44h50v-62h64v50h60v-26h50v40h60v-20h50v32h420v-30h50v-44h60v52h56v-26h70v36h80v60z" fill="#1b4d5a"/>
+        <g class="skylon">
+        <path d="M714 400l5-138h10l5 138z" fill="#1b4d5a"/>
+        <path d="M700 250h48l-7 14h-34zM706 243h36v7h-36zM723 206h2v37h-2z" fill="#1b4d5a"/>
+        <path d="M703 254h42" stroke="#f2b84b" stroke-width="3" stroke-dasharray="4 3"/>
+        </g>
+      </g>
+      <path d="M0 432C250 392 400 378 600 378S950 392 1200 432v50C950 402 800 392 600 392S250 402 0 482z" fill="#1c6f6d"/>
+      <path class="lit" d="M0 480C250 402 400 390 600 390S950 402 1200 480V700C950 612 800 596 600 596S250 612 0 700z"/>
+      <path d="M0 480C250 402 400 390 600 390S950 402 1200 480V700C950 612 800 596 600 596S250 612 0 700z" fill="url(#sheet)"/>
+      <path id="crest" d="M0 480C250 402 400 390 600 390S950 402 1200 480" fill="none"/>
+      <path id="base" d="M0 700C250 612 400 596 600 596S950 612 1200 700" fill="none"/>
+      <g id="streaks" stroke="#fff" stroke-linecap="round" fill="none"></g>
+      <path d="M0 696C250 608 400 592 600 592S950 608 1200 696V800H0z" fill="url(#river)"/>
+      <g id="mist"></g>
+      <g class="boat">
+        <path d="M530 672h140l-14 26H546z" fill="#f4f8f6"/><path d="M538 686h124l-6 12H546z" fill="#17495c"/>
+        <path d="M548 652h104v3H548zM556 655v17M600 655v17M644 655v17" fill="#f4f8f6" stroke="#f4f8f6" stroke-width="2"/>
+        <g fill="#4d9fff"><path d="M560 672q6-18 12 0zM576 672q6-18 12 0zM606 672q6-18 12 0zM622 672q6-18 12 0zM566 652q6-18 12 0zM582 652q6-18 12 0zM610 652q6-18 12 0zM626 652q6-18 12 0z"/></g>
+      </g>
+    </svg>
+    <div class="hero-text">
+      <h1>Christine, we’re going to Niagara Falls</h1>
+      <p>Five days, all four of us, spring 2027.</p>
+    </div>
+    <div class="lights" role="group" aria-label="Light the falls">
+      <span>Light the falls</span>
+      <button type="button" data-light="#35a994" style="--c:#35a994" aria-label="River green" aria-pressed="true"></button>
+      <button type="button" data-light="#3b7fe0" style="--c:#3b7fe0" aria-label="Poncho blue" aria-pressed="false"></button>
+      <button type="button" data-light="#d8412f" style="--c:#d8412f" aria-label="Maple red" aria-pressed="false"></button>
+      <button type="button" data-light="#e5a42f" style="--c:#e5a42f" aria-label="Ice wine gold" aria-pressed="false"></button>
+      <button type="button" data-light="#a45bd1" style="--c:#a45bd1" aria-label="Violet" aria-pressed="false"></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="count" aria-live="off">
+      <p><strong id="countNumber">–</strong> <span id="countLabel">days until spring</span></p>
+      <nav aria-label="On this page"><a href="#gifts">The gifts</a><a href="#days">The five days</a><a href="#skylon">The tower</a><a href="#know">Good to know</a></nav>
+    </section>
+
+    <section id="gifts" class="wrap">
+      <h2>Everything you unwrapped has a job</h2>
+      <p class="intro">You may have wondered why anyone needs a poncho for Christmas. Here’s why.</p>
+      <dl class="gifts">
+        <div><dt>Ponchos</dt><dd>For the boat, which goes close enough to the falls that you stop seeing the falls.</dd></div>
+        <div><dt>Phone covers</dt><dd>So the pictures survive the boat, and so do the phones.</dd></div>
+        <div><dt>Maple syrup</dt><dd>Pancake practice. We’re guests in Canada and should arrive prepared.</dd></div>
+        <div><dt>Ice wine</dt><dd>Pressed from grapes left on the vine until they freeze. We’re going to a place that made it famous.</dd></div>
+        <div><dt>Monogrammed glasses</dt><dd>For the ice wine now, and for whatever we bring home from Inniskillin.</dd></div>
+      </dl>
+    </section>
+
+    <section id="days" class="wrap">
+      <h2>The five days</h2>
+      <p class="intro">A plan with plenty of slack. If it pours, swap any day for another. If it pours on boat day, we were getting wet anyway.</p>
+      <div class="days">
+        <details open>
+          <summary><span class="when" data-day="0">Day 1</span><span class="what">Cherry Hill to Canada</span></summary>
+          <ul>
+            <li><b>Morning</b> Leave Cherry Hill early. It’s roughly 400 miles, about seven hours before stops.</li>
+            <li><b>Midday</b> Lunch and a leg stretch along the way. Corning, New York, home of the glass museum, is a good one if we take the southern route.</li>
+            <li><b>Afternoon</b> Passports out, over the border, and check in at the Hilton on Fallsview Boulevard.</li>
+            <li><b>Evening</b> Easy dinner, then walk down for our first look at the falls lit up in color.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><span class="when" data-day="1">Day 2</span><span class="what">The falls and the Maid of the Mist</span></summary>
+          <ul>
+            <li><b>Morning</b> Ponchos on. The Maid of the Mist sails from the American side, so we walk across the Rainbow Bridge with our passports and visit two countries before lunch.</li>
+            <li><b>Midday</b> Goat Island and Terrapin Point, right at the edge of the Horseshoe Falls. Then back to Canada.</li>
+            <li><b>Afternoon</b> Table Rock and Journey Behind the Falls, the tunnels that come out beside the water.</li>
+            <li><b>Evening</b> Dry clothes. Clifton Hill for the SkyWheel, mini golf and something with too much sugar.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><span class="when" data-day="2">Day 3</span><span class="what">The Skylon Tower and the gorge</span></summary>
+          <ul>
+            <li><b>Morning</b> Sleep in, hotel pool, pancakes.</li>
+            <li><b>Midday</b> White Water Walk, a boardwalk beside the rapids, or the Butterfly Conservatory if we want warm and gentle.</li>
+            <li><b>Late afternoon</b> The Skylon Tower. You three go up. I have a <a href="#skylon">prior commitment</a>.</li>
+            <li><b>Evening</b> Dinner together, at ground level.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><span class="when" data-day="3">Day 4</span><span class="what">Inniskillin and Niagara-on-the-Lake</span></summary>
+          <ul>
+            <li><b>Morning</b> Drive the Niagara Parkway north along the river, with a stop at the Floral Clock.</li>
+            <li><b>Midday</b> Inniskillin for the vineyard, a tour and ice wine at the source.</li>
+            <li><b>Afternoon</b> Niagara-on-the-Lake: Queen Street shops, ice cream, a walk to Lake Ontario.</li>
+            <li><b>Evening</b> The nice dinner. Fireworks over the falls afterward if the season has started.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><span class="when" data-day="4">Day 5</span><span class="what">One more look, then home</span></summary>
+          <ul>
+            <li><b>Early</b> Coffee by the railing before the crowds come.</li>
+            <li><b>Morning</b> Last souvenirs, check out, passports out again.</li>
+            <li><b>Afternoon</b> The long drive home. Whoever has the best falls photo picks the music.</li>
+          </ul>
+        </details>
+      </div>
+      <div class="extras">
+        <h3>If we have time</h3>
+        <p>Niagara Parks Power Station and its tunnel, Bird Kingdom, the Whirlpool Aero Car, Fort George, or an afternoon of doing nothing with a view.</p>
+      </div>
+    </section>
+
+    <section id="skylon" class="tower">
+      <div class="tower-grid">
+        <svg viewBox="0 0 160 700" aria-hidden="true">
+          <path d="M79 0h2v64h-2z" fill="#e9f4f1"/>
+          <path d="M44 64h72v18H44z" fill="#e9f4f1"/><path d="M20 82h120l-20 42H40z" fill="#e9f4f1"/>
+          <path d="M28 98h104" stroke="#e5a42f" stroke-width="8" stroke-dasharray="10 5"/>
+          <path d="M66 124h28l12 536H54z" fill="#b9d3ce"/>
+          <path d="M80 124v536" stroke="#7fa8a2" stroke-width="3"/>
+          <rect class="lift" x="70" y="590" width="20" height="30" rx="8" fill="#f7d038"/>
+          <path d="M14 660h132v40H14z" fill="#e9f4f1"/>
+          <path d="M100 672h30v28h-30z" fill="#1c6f6d"/><path d="M96 664h38v9H96z" fill="#35a994"/>
+        </svg>
+        <div class="tower-notes">
+          <div>
+            <h2>You three, up here</h2>
+            <p>The Skylon’s observation deck stands 775 feet above the bottom of the falls. A little yellow elevator crawls up the outside of the tower to reach it. The outside. Take pictures.</p>
+          </div>
+          <div>
+            <h2>Me, down here</h2>
+            <p>There’s a Starbucks at the base. I don’t like heights, and somebody has to guard it. Wave when you get to the top. I’ll be the one not looking up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="know" class="wrap">
+      <h2>Good to know</h2>
+      <div class="know">
+        <article><h3>Where we’re staying</h3><p>Hilton Niagara Falls/Fallsview Hotel &amp; Suites<br>6361 Fallsview Blvd, Niagara Falls, Ontario</p><p><a href="https://www.hilton.com/en/hotels/iagdtdt/">Hotel site</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Cherry+Hill,+NJ&amp;destination=Hilton+Niagara+Falls+Fallsview,+6361+Fallsview+Blvd,+Niagara+Falls,+ON">Directions from home</a></p></article>
+        <article><h3>When the boats run</h3><p>Opening day depends on the ice. The Maid of the Mist started May 1 in 2025 and April 24 in 2026, so mid-May is a safer bet than April. If it isn’t running, Niagara City Cruises does the same trip from the Canadian side.</p><p><a href="https://www.maidofthemist.com/schedule-pricing/">Maid of the Mist schedule</a> · <a href="https://www.niagaraparks.com/attractions/hornblower-niagara-cruises/">Niagara City Cruises</a></p></article>
+        <article><h3>Inniskillin</h3><p>1499 Line 3, Niagara-on-the-Lake. Check tour times before we go. You have to be 19 to taste in Ontario.</p><p><a href="https://www.inniskillin.com/visit-us/niagara/">Visit details</a> · <a href="https://www.exploretock.com/inniskillin/">Book a tour</a></p></article>
+        <article><h3>After dark</h3><p>The falls are lit every night. In 2026 the nightly summer fireworks began May 15, at 10 pm. The 2027 dates aren’t posted yet.</p><p><a href="https://www.niagaraparks.com/events/falls-fireworks/">Fireworks schedule</a></p></article>
+        <article><h3>Skylon Tower</h3><p>5200 Robinson Street. Up for the view, down for the latte.</p><p><a href="https://www.skylon.com/">Tower tickets</a></p></article>
+        <article><h3>Pack</h3><ul><li>Passports, all four</li><li>Ponchos and phone covers</li><li>Shoes that can get wet, and a dry pair</li><li>A warm layer for the mist and the evenings</li><li>Swimsuits for the hotel pool</li><li>A phone plan that works in Canada</li></ul></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Merry Christmas. I can’t wait to stand next to you there.</p>
+    <p class="small">Except on the tower.</p>
+    <button type="button" id="rewrap">Wrap it up again</button>
+  </footer>
+  <script src="niagara.js"></script>
+</body>
+</html>

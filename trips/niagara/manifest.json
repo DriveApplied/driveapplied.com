@@ -1,0 +1,10 @@
+{
+  "name": "Our Niagara Falls Trip",
+  "short_name": "Niagara",
+  "description": "Five days at Niagara Falls, spring 2027",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#06262e",
+  "theme_color": "#06262e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
