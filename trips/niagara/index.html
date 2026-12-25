@@ -45,7 +45,7 @@
       <path d="M0 480C250 402 400 390 600 390S950 402 1200 480V700C950 612 800 596 600 596S250 612 0 700z" fill="url(#sheet)"/>
       <path id="crest" d="M0 480C250 402 400 390 600 390S950 402 1200 480" fill="none"/>
       <path id="base" d="M0 700C250 612 400 596 600 596S950 612 1200 700" fill="none"/>
-      <g id="streaks" stroke="#fff" stroke-linecap="round" fill="none"></g>
+      <g id="streaks" class="streaks" stroke="#fff" stroke-linecap="round" fill="none"></g>
       <path d="M0 696C250 608 400 592 600 592S950 608 1200 696V800H0z" fill="url(#river)"/>
       <g id="mist"></g>
       <g class="boat">
@@ -71,7 +71,7 @@
   <main>
     <section class="count" aria-live="off">
       <p><strong id="countNumber">–</strong> <span id="countLabel">days until spring</span></p>
-      <nav aria-label="On this page"><a href="#gifts">The gifts</a><a href="#days">The five days</a><a href="#skylon">The tower</a><a href="#know">Good to know</a></nav>
+      <nav aria-label="On this page"><a href="#gifts">The gifts</a><a href="#hotel">The hotel</a><a href="#days">The five days</a><a href="#skylon">The tower</a><a href="#know">Good to know</a></nav>
     </section>
 
     <section id="gifts" class="wrap">
@@ -84,6 +84,52 @@
         <div><dt>Ice wine</dt><dd>Pressed from grapes left on the vine until they freeze. We’re going to a place that made it famous.</dd></div>
         <div><dt>Monogrammed glasses</dt><dd>For the ice wine now, and for whatever we bring home from Inniskillin.</dd></div>
       </dl>
+    </section>
+
+    <section id="hotel" class="hotel">
+      <div class="wrap">
+        <h2>Our home base, the Hilton</h2>
+        <p class="intro">Two towers on the hill above the Horseshoe Falls. Drop the bags, find the pool, and settle who gets the bed by the window. I’ll be asking about the lower floors.</p>
+        <p><a href="https://www.hilton.com/en/hotels/xlvnfhf-hilton-niagara-falls-fallsview-hotel-and-suites/">See the hotel</a></p>
+      </div>
+      <svg class="hotel-scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of the two Hilton towers with the Horseshoe Falls behind them">
+        <defs>
+          <linearGradient id="plunge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35a994"/><stop offset=".3" stop-color="#8fd3c7"/><stop offset=".65" stop-color="#e9f4f1"/></linearGradient>
+        </defs>
+        <path d="M0 0h1200v640H0z" fill="#1c6f6d"/>
+        <path d="M40 60h120M210 34h80M330 76h150M560 40h110M700 84h90M830 38h140M1010 90h110M90 118h110M260 140h60M900 130h90M1060 170h100M1090 260h80M1110 350h70M1060 430h90" stroke="#e9f4f1" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+        <path d="M0 250C180 165 400 120 620 120S1010 190 1040 310C1060 420 990 500 900 640H0z" fill="url(#plunge)"/>
+        <path id="hotelCrest" d="M0 250C180 165 400 120 620 120S1010 190 1040 310" fill="none" stroke="#e9f4f1" stroke-width="5"/>
+        <g id="hotelStreaks" class="streaks" stroke="#fff" stroke-linecap="round" fill="none"></g>
+        <path d="M0 640V572q17 -30.6 34 0q23 -41.4 46 0q19 -34.2 38 0q26 -46.8 52 0q20 -36 40 0q22 -39.6 44 0q17 -30.6 34 0q23 -41.4 46 0q19 -34.2 38 0q26 -46.8 52 0q20 -36 40 0q22 -39.6 44 0q17 -30.6 34 0q23 -41.4 46 0q19 -34.2 38 0q26 -46.8 52 0q20 -36 40 0q22 -39.6 44 0q17 -30.6 34 0q23 -41.4 46 0q19 -34.2 38 0q26 -46.8 52 0q20 -36 40 0q22 -39.6 44 0q17 -30.6 34 0q23 -41.4 46 0q19 -34.2 38 0q26 -46.8 52 0q20 -36 40 0V640z" fill="#0b3440"/>
+        <g>
+          <path d="M392 176l26-62h112l22 62z" fill="#35806b"/>
+          <path d="M408 176l19-62M428 176l11-62M448 176l4-62" stroke="#1c5a4c" stroke-width="2"/>
+          <path d="M462 104h84v72h-84z" fill="#f3eee2"/><path d="M470 116h68v26h-68z" fill="#123b42"/>
+          <path d="M376 176h192v14H376z" fill="#fffaf0"/><path d="M382 190h180v450H382z" fill="#f3eee2"/>
+          <path d="M510 190h52v450h-52z" fill="#d9d3c4"/>
+          <path d="M376 262h192v8H376z" fill="#fffaf0"/>
+          <path d="M394 200h6v10h-6zM418 200h6v10h-6zM442 200h6v10h-6zM466 200h6v10h-6zM490 200h6v10h-6zM522 200h6v10h-6zM542 200h6v10h-6zM391 254v-26.5a7.5 7.5 0 0 1 15 0v26.5zM414 254v-26.5a7.5 7.5 0 0 1 15 0v26.5zM437 254v-26.5a7.5 7.5 0 0 1 15 0v26.5zM460 254v-26.5a7.5 7.5 0 0 1 15 0v26.5zM483 254v-26.5a7.5 7.5 0 0 1 15 0v26.5zM518 254v-27a7 7 0 0 1 14 0v27zM539 254v-27a7 7 0 0 1 14 0v27z" fill="#123b42"/>
+          <path d="M448 312h38v328h-38z" fill="#123b42"/>
+          <path d="M448 331h38M448 350h38M448 369h38M448 388h38M448 407h38M448 426h38M448 445h38M448 464h38M448 483h38M448 502h38M448 521h38M448 540h38M448 559h38M448 578h38M448 597h38M467 312v328" stroke="#4d7f85" stroke-width="2"/>
+          <path d="M400 316h6v10h-6zM400 335h6v10h-6zM400 354h6v10h-6zM400 373h6v10h-6zM400 392h6v10h-6zM400 411h6v10h-6zM400 430h6v10h-6zM400 449h6v10h-6zM400 468h6v10h-6zM400 487h6v10h-6zM400 506h6v10h-6zM400 525h6v10h-6zM400 544h6v10h-6zM400 563h6v10h-6zM400 582h6v10h-6zM400 601h6v10h-6zM400 620h6v10h-6zM424 316h6v10h-6zM424 335h6v10h-6zM424 354h6v10h-6zM424 373h6v10h-6zM424 392h6v10h-6zM424 411h6v10h-6zM424 430h6v10h-6zM424 449h6v10h-6zM424 468h6v10h-6zM424 487h6v10h-6zM424 506h6v10h-6zM424 525h6v10h-6zM424 544h6v10h-6zM424 563h6v10h-6zM424 582h6v10h-6zM424 601h6v10h-6zM424 620h6v10h-6zM496 316h6v10h-6zM496 335h6v10h-6zM496 354h6v10h-6zM496 373h6v10h-6zM496 392h6v10h-6zM496 411h6v10h-6zM496 430h6v10h-6zM496 449h6v10h-6zM496 468h6v10h-6zM496 487h6v10h-6zM496 506h6v10h-6zM496 525h6v10h-6zM496 544h6v10h-6zM496 563h6v10h-6zM496 582h6v10h-6zM496 601h6v10h-6zM496 620h6v10h-6zM522 316h6v10h-6zM522 335h6v10h-6zM522 354h6v10h-6zM522 373h6v10h-6zM522 392h6v10h-6zM522 411h6v10h-6zM522 430h6v10h-6zM522 449h6v10h-6zM522 468h6v10h-6zM522 487h6v10h-6zM522 506h6v10h-6zM522 525h6v10h-6zM522 544h6v10h-6zM522 563h6v10h-6zM522 582h6v10h-6zM522 601h6v10h-6zM522 620h6v10h-6zM542 316h6v10h-6zM542 335h6v10h-6zM542 354h6v10h-6zM542 373h6v10h-6zM542 392h6v10h-6zM542 411h6v10h-6zM542 430h6v10h-6zM542 449h6v10h-6zM542 468h6v10h-6zM542 487h6v10h-6zM542 506h6v10h-6zM542 525h6v10h-6zM542 544h6v10h-6zM542 563h6v10h-6zM542 582h6v10h-6zM542 601h6v10h-6zM542 620h6v10h-6z" fill="#123b42"/>
+          <path d="M424 373h6v10h-6zM522 449h6v10h-6zM400 506h6v10h-6zM542 335h6v10h-6z" fill="#e5a42f"/>
+          <text x="390" y="299" class="sign">Hilton</text>
+        </g>
+        <g>
+          <path d="M622 326l24-50h50l22 50zM760 290l20-48h36l22 48z" fill="#35806b"/>
+          <path d="M640 326l16-50M662 326l6-50M682 326l-3-50M796 290l-4-48M814 290l-8-48" stroke="#1c5a4c" stroke-width="2"/>
+          <path d="M704 254h44v90h-44zM742 226h44v110h-44z" fill="#fffaf0"/><path d="M714 262h9v15h-9zM753 240h9v32h-9z" fill="#123b42"/>
+          <path d="M718 290h122v350H718z" fill="#d9d3c4"/><path d="M714 284h130v9H714z" fill="#fffaf0"/>
+          <path d="M618 334h108v306H618z" fill="#f3eee2"/><path d="M612 324h120v12H612z" fill="#fffaf0"/>
+          <path d="M634 390h30v250h-30z" fill="#123b42"/>
+          <path d="M634 409h30M634 428h30M634 447h30M634 466h30M634 485h30M634 504h30M634 523h30M634 542h30M634 561h30M634 580h30M634 599h30" stroke="#4d7f85" stroke-width="2"/>
+          <path d="M680 392h6v10h-6zM680 411h6v10h-6zM680 430h6v10h-6zM680 449h6v10h-6zM680 468h6v10h-6zM680 487h6v10h-6zM680 506h6v10h-6zM680 525h6v10h-6zM680 544h6v10h-6zM680 563h6v10h-6zM680 582h6v10h-6zM680 601h6v10h-6zM680 620h6v10h-6zM704 392h6v10h-6zM704 411h6v10h-6zM704 430h6v10h-6zM704 449h6v10h-6zM704 468h6v10h-6zM704 487h6v10h-6zM704 506h6v10h-6zM704 525h6v10h-6zM704 544h6v10h-6zM704 563h6v10h-6zM704 582h6v10h-6zM704 601h6v10h-6zM704 620h6v10h-6zM736 310h6v10h-6zM736 329h6v10h-6zM736 348h6v10h-6zM736 367h6v10h-6zM736 386h6v10h-6zM736 405h6v10h-6zM736 424h6v10h-6zM736 443h6v10h-6zM736 462h6v10h-6zM736 481h6v10h-6zM736 500h6v10h-6zM736 519h6v10h-6zM736 538h6v10h-6zM736 557h6v10h-6zM736 576h6v10h-6zM736 595h6v10h-6zM736 614h6v10h-6zM758 310h6v10h-6zM758 329h6v10h-6zM758 348h6v10h-6zM758 367h6v10h-6zM758 386h6v10h-6zM758 405h6v10h-6zM758 424h6v10h-6zM758 443h6v10h-6zM758 462h6v10h-6zM758 481h6v10h-6zM758 500h6v10h-6zM758 519h6v10h-6zM758 538h6v10h-6zM758 557h6v10h-6zM758 576h6v10h-6zM758 595h6v10h-6zM758 614h6v10h-6zM794 310h6v10h-6zM794 329h6v10h-6zM794 348h6v10h-6zM794 367h6v10h-6zM794 386h6v10h-6zM794 405h6v10h-6zM794 424h6v10h-6zM794 443h6v10h-6zM794 462h6v10h-6zM794 481h6v10h-6zM794 500h6v10h-6zM794 519h6v10h-6zM794 538h6v10h-6zM794 557h6v10h-6zM794 576h6v10h-6zM794 595h6v10h-6zM794 614h6v10h-6zM816 310h6v10h-6zM816 329h6v10h-6zM816 348h6v10h-6zM816 367h6v10h-6zM816 386h6v10h-6zM816 405h6v10h-6zM816 424h6v10h-6zM816 443h6v10h-6zM816 462h6v10h-6zM816 481h6v10h-6zM816 500h6v10h-6zM816 519h6v10h-6zM816 538h6v10h-6zM816 557h6v10h-6zM816 576h6v10h-6zM816 595h6v10h-6zM816 614h6v10h-6z" fill="#123b42"/>
+          <path d="M680 449h6v10h-6zM758 405h6v10h-6zM816 500h6v10h-6zM704 525h6v10h-6z" fill="#e5a42f"/>
+          <text x="626" y="370" class="sign">Hilton</text>
+        </g>
+        <path d="M300 640c10-40 40-50 62-34 14-26 50-22 62 34zM560 640c8-34 34-42 52-24 16-22 46-14 54 24zM812 640c10-44 44-52 66-32 18-18 46-6 54 32z" fill="#17495c"/>
+      </svg>
     </section>
 
     <section id="days" class="wrap">
@@ -169,7 +215,7 @@
     <section id="know" class="wrap">
       <h2>Good to know</h2>
       <div class="know">
-        <article><h3>Where we’re staying</h3><p>Hilton Niagara Falls/Fallsview Hotel &amp; Suites<br>6361 Fallsview Blvd, Niagara Falls, Ontario</p><p><a href="https://www.hilton.com/en/hotels/iagdtdt/">Hotel site</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Cherry+Hill,+NJ&amp;destination=Hilton+Niagara+Falls+Fallsview,+6361+Fallsview+Blvd,+Niagara+Falls,+ON">Directions from home</a></p></article>
+        <article><h3>Where we’re staying</h3><p>Hilton Niagara Falls/Fallsview Hotel &amp; Suites<br>6361 Fallsview Blvd, Niagara Falls, Ontario</p><p><a href="https://www.hilton.com/en/hotels/xlvnfhf-hilton-niagara-falls-fallsview-hotel-and-suites/">Hotel site</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Cherry+Hill,+NJ&amp;destination=Hilton+Niagara+Falls+Fallsview,+6361+Fallsview+Blvd,+Niagara+Falls,+ON">Directions from home</a></p></article>
         <article><h3>When the boats run</h3><p>Opening day depends on the ice. The Maid of the Mist started May 1 in 2025 and April 24 in 2026, so mid-May is a safer bet than April. If it isn’t running, Niagara City Cruises does the same trip from the Canadian side.</p><p><a href="https://www.maidofthemist.com/schedule-pricing/">Maid of the Mist schedule</a> · <a href="https://www.niagaraparks.com/attractions/hornblower-niagara-cruises/">Niagara City Cruises</a></p></article>
         <article><h3>Inniskillin</h3><p>1499 Line 3, Niagara-on-the-Lake. Check tour times before we go. You have to be 19 to taste in Ontario.</p><p><a href="https://www.inniskillin.com/visit-us/niagara/">Visit details</a> · <a href="https://www.exploretock.com/inniskillin/">Book a tour</a></p></article>
         <article><h3>After dark</h3><p>The falls are lit every night. In 2026 the nightly summer fireworks began May 15, at 10 pm. The 2027 dates aren’t posted yet.</p><p><a href="https://www.niagaraparks.com/events/falls-fireworks/">Fireworks schedule</a></p></article>

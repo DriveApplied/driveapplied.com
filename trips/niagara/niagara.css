@@ -13,7 +13,7 @@ button { font:inherit; }
 .hero { position:relative; height:100vh; height:100svh; min-height:600px; overflow:hidden; background:var(--night); color:#fff; }
 .scene { --lit:#35a994; position:absolute; inset:0; width:100%; height:100%; }
 .lit { fill:var(--lit); transition:fill 1.2s; }
-#streaks path { stroke-dasharray:46 22 80 30; animation:fall 2s linear infinite; }
+.streaks path { stroke-dasharray:46 22 80 30; animation:fall 2s linear infinite; }
 #mist ellipse { animation:drift 7s ease-in-out infinite alternate; }
 .boat { animation:bob 4s ease-in-out infinite alternate; }
 @keyframes fall { to { stroke-dashoffset:-178; } }
@@ -41,7 +41,10 @@ button { font:inherit; }
 .gifts div { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); gap:4px 32px; padding:18px 0; border-top:1px solid #b5d0cb; }
 .gifts dt { font:400 1.55rem/1.2 Limelight,serif; color:var(--red); }
 .gifts dd { margin:0; }
-#days { padding-top:0; scroll-margin-top:32px; }
+.hotel .wrap { padding:0 0 36px; }
+.hotel { scroll-margin-top:32px; }
+.hotel-scene { display:block; width:100%; height:clamp(420px,50vw,680px); }
+.sign { font:700 21px Georgia,serif; fill:#1d3f8f; }
 .days { margin-top:32px; }
 details { border-top:1px solid #b5d0cb; }
 summary { position:relative; display:grid; grid-template-columns:130px 1fr; align-items:baseline; gap:2px 16px; padding:18px 40px 18px 0; cursor:pointer; list-style:none; }

@@ -64,20 +64,24 @@ function draw(parent, tag, attributes) {
   Object.entries(attributes).forEach(([key, value]) => element.setAttribute(key, value));
   parent.append(element);
 }
-const crest = $("#crest");
-const base = $("#base");
-const crestLength = crest.getTotalLength();
-const baseLength = base.getTotalLength();
-for (let i = 0; i <= 90; i += 1) {
-  const top = crest.getPointAtLength((crestLength * i) / 90);
-  const bottom = base.getPointAtLength((baseLength * i) / 90);
-  draw($("#streaks"), "path", {
-    d: `M${top.x} ${top.y}L${bottom.x} ${bottom.y}`,
-    "stroke-width": 1.5 + Math.random() * 3,
-    opacity: 0.15 + Math.random() * 0.4,
-    style: `animation-duration:${1.6 + Math.random() * 1.6}s;animation-delay:-${Math.random() * 3}s`
-  });
+// Draws falling water from points along a crest; bottomFor gives where each line lands.
+function drawStreaks(parent, crest, count, bottomFor) {
+  const length = crest.getTotalLength();
+  for (let i = 0; i <= count; i += 1) {
+    const top = crest.getPointAtLength((length * i) / count);
+    const bottom = bottomFor(i / count, top);
+    draw(parent, "path", {
+      d: `M${top.x} ${top.y}L${bottom.x} ${bottom.y}`,
+      "stroke-width": 1.5 + Math.random() * 3,
+      opacity: 0.15 + Math.random() * 0.4,
+      style: `animation-duration:${1.6 + Math.random() * 1.6}s;animation-delay:-${Math.random() * 3}s`
+    });
+  }
 }
+const base = $("#base");
+const baseLength = base.getTotalLength();
+drawStreaks($("#streaks"), $("#crest"), 90, (part) => base.getPointAtLength(baseLength * part));
+drawStreaks($("#hotelStreaks"), $("#hotelCrest"), 70, (part, top) => ({ x: top.x - part * 30, y: top.y + 170 }));
 for (let i = 0; i < 70; i += 1) {
   draw($("#stars"), "circle", { cx: Math.random() * 1200, cy: Math.random() * 300, r: 0.5 + Math.random() * 1.1, opacity: 0.25 + Math.random() * 0.6 });
 }
